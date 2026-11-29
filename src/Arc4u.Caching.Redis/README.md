@@ -22,6 +22,6 @@ The `Caching` section declares the cache with `"Kind": "Redis"` (settings `Conne
 
 ## Documentation
 
-- Guide: [Redis cache](https://arc4u-org.github.io/Arc4u/guides/caching/redis.html)
-- API reference: [Arc4u.Caching.Redis](https://arc4u-org.github.io/Arc4u/api/Arc4u.Caching.Redis.html)
+- Guide: [Redis cache](https://docs.arc4u.net/guides/caching/redis.html)
+- API reference: [Arc4u.Caching.Redis](https://docs.arc4u.net/api/Arc4u.Caching.Redis.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

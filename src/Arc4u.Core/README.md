@@ -27,6 +27,6 @@ Two `Money` instances with the same amount and currency are equal.
 
 ## Documentation
 
-- Guide: [Concepts](https://arc4u-org.github.io/Arc4u/concepts/)
-- API reference: [Arc4u.Core](https://arc4u-org.github.io/Arc4u/api/Arc4u.Core.html)
+- Guide: [Concepts](https://docs.arc4u.net/concepts/)
+- API reference: [Arc4u.Core](https://docs.arc4u.net/api/Arc4u.Core.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

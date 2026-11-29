@@ -22,6 +22,6 @@ TimeSpan left = timeout.RemainingTime();
 
 ## Documentation
 
-- Guide: [Concepts](https://arc4u-org.github.io/Arc4u/concepts/)
-- API reference: [Arc4u](https://arc4u-org.github.io/Arc4u/api/Arc4u.html)
+- Guide: [Concepts](https://docs.arc4u.net/concepts/)
+- API reference: [Arc4u](https://docs.arc4u.net/api/Arc4u.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

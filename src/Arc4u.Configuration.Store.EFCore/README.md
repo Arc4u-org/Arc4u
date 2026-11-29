@@ -26,6 +26,6 @@ builder.Services.AddSectionStoreService();
 
 ## Documentation
 
-- Guide: [Configuration store](https://arc4u-org.github.io/Arc4u/guides/configuration/configuration-store.html)
-- API reference: [Arc4u.Configuration.Store](https://arc4u-org.github.io/Arc4u/api/Arc4u.Configuration.Store.html)
+- Guide: [Configuration store](https://docs.arc4u.net/guides/configuration/configuration-store.html)
+- API reference: [Arc4u.Configuration.Store](https://docs.arc4u.net/api/Arc4u.Configuration.Store.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

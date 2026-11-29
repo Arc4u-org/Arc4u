@@ -21,6 +21,6 @@ builder.Services.AddApplicationConfig(builder.Configuration);
 
 ## Documentation
 
-- Guide: [Configuration](https://arc4u-org.github.io/Arc4u/guides/configuration/)
-- API reference: [Arc4u.Configuration](https://arc4u-org.github.io/Arc4u/api/Arc4u.Configuration.html)
+- Guide: [Configuration](https://docs.arc4u.net/guides/configuration/)
+- API reference: [Arc4u.Configuration](https://docs.arc4u.net/api/Arc4u.Configuration.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

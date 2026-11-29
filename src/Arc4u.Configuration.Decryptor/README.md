@@ -23,6 +23,6 @@ The certificate is read from the `EncryptionCertificate` section, under `Store` 
 
 ## Documentation
 
-- Guide: [Decrypting secrets](https://arc4u-org.github.io/Arc4u/guides/configuration/decrypting-secrets.html)
-- API reference: [Arc4u.Configuration.Decryptor](https://arc4u-org.github.io/Arc4u/api/Arc4u.Configuration.Decryptor.html)
+- Guide: [Decrypting secrets](https://docs.arc4u.net/guides/configuration/decrypting-secrets.html)
+- API reference: [Arc4u.Configuration.Decryptor](https://docs.arc4u.net/api/Arc4u.Configuration.Decryptor.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

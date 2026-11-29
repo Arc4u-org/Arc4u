@@ -23,6 +23,6 @@ var principal = await host.Services.GetRequiredService<IAppPrincipalFactory>().C
 
 ## Documentation
 
-- Guide: [Desktop and mobile clients](https://arc4u-org.github.io/Arc4u/guides/authentication-client/desktop.html)
-- API reference: [Arc4u.OAuth2.Client](https://arc4u-org.github.io/Arc4u/api/Arc4u.OAuth2.Client.html)
+- Guide: [Desktop and mobile clients](https://docs.arc4u.net/guides/authentication-client/desktop.html)
+- API reference: [Arc4u.OAuth2.Client](https://docs.arc4u.net/api/Arc4u.OAuth2.Client.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

@@ -10,9 +10,9 @@ The Usage block is at most 10 lines of C# and is compile-checked like any docume
 Keep the four sections (title + one-line purpose, Install, Usage, Documentation) in this order.
 
 Guide and API reference links per package (every package shipped in 9.x, that is every
-packable project in src/Arc4u.slnx). Base URL: https://arc4u-org.github.io/Arc4u/
+packable project in src/Arc4u.slnx). Base URL: https://docs.arc4u.net/
 Use the guide URL as is for the guide's index page; for a sub-page use .../<topic>.html
-(for example https://arc4u-org.github.io/Arc4u/guides/caching/redis.html). The API column is a namespace page that exists
+(for example https://docs.arc4u.net/guides/caching/redis.html). The API column is a namespace page that exists
 in the API reference: package READMEs are not built by DocFX, so a wrong URL is never reported.
 '(none)' means the package has no API page: omit the API reference line.
 The package ID (title, install command) is the <PackageId> of the .csproj, not the folder name.
@@ -81,6 +81,6 @@ builder.Services.Add<Feature>(builder.Configuration);
 
 ## Documentation
 
-- Guide: [<Area name>](https://arc4u-org.github.io/Arc4u/guides/<area>/)
-- API reference: [<Namespace>](https://arc4u-org.github.io/Arc4u/api/<Namespace>.html)
+- Guide: [<Area name>](https://docs.arc4u.net/guides/<area>/)
+- API reference: [<Namespace>](https://docs.arc4u.net/api/<Namespace>.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

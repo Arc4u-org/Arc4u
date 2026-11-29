@@ -23,6 +23,6 @@ if (result.IsFailed)
 
 ## Documentation
 
-- Guide: [gRPC and API versioning](https://arc4u-org.github.io/Arc4u/guides/grpc-versioning/)
-- API reference: [Arc4u.AspNetCore.gRpc](https://arc4u-org.github.io/Arc4u/api/Arc4u.AspNetCore.gRpc.html)
+- Guide: [gRPC and API versioning](https://docs.arc4u.net/guides/grpc-versioning/)
+- API reference: [Arc4u.AspNetCore.gRpc](https://docs.arc4u.net/api/Arc4u.AspNetCore.gRpc.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

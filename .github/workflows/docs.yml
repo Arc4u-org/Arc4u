@@ -9,6 +9,10 @@ name: Docs
 #  - Settings -> Pages -> Source: GitHub Actions.
 #  - Settings -> Environments -> github-pages -> Deployment branches must allow
 #    develop/9.1.0 (the default protection rule only allows the default branch).
+#  - Settings -> Pages -> Custom domain: docs.arc4u.net, then Enforce HTTPS.
+#    DNS: docs.arc4u.net CNAME arc4u-org.github.io. The site is served from the
+#    root of that domain (docs/docfx.json baseUrl); no CNAME file is needed with
+#    an Actions deployment.
 
 on:
   workflow_dispatch:
@@ -58,7 +62,7 @@ jobs:
             --max-retries 2
             --timeout 20
             --exclude-path docs/_site/api
-            --exclude '^https://arc4u-org\.github\.io/'
+            --exclude '^https://docs\.arc4u\.net/'
             'docs/_site/**/*.html'
           fail: false
 

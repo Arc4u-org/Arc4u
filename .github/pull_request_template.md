@@ -11,4 +11,4 @@ Closes #<!-- issue number -->
 - [ ] Public types and members have XML comments.
 - [ ] The documentation under `docs/` and the package `README.md` are updated if the change affects how Arc4u is used.
 - [ ] `CHANGELOG.md` is updated under `## [Unreleased]` (Added, Changed, Deprecated, Removed, Fixed or Security), or the change is not visible to users (build, tests, internal refactoring).
-- [ ] Breaking changes are described in the [migration guide](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html).
+- [ ] Breaking changes are described in the [migration guide](https://docs.arc4u.net/migration/8x-to-9.html).

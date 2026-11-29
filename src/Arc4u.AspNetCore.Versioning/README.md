@@ -20,6 +20,6 @@ The package targets `net10.0` and `net11.0`.
 
 ## Documentation
 
-- Guide: [gRPC and API versioning](https://arc4u-org.github.io/Arc4u/guides/grpc-versioning/)
-- API reference: [Arc4u.AspNetCore.Versioning](https://arc4u-org.github.io/Arc4u/api/Arc4u.AspNetCore.Versioning.html)
+- Guide: [gRPC and API versioning](https://docs.arc4u.net/guides/grpc-versioning/)
+- API reference: [Arc4u.AspNetCore.Versioning](https://docs.arc4u.net/api/Arc4u.AspNetCore.Versioning.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

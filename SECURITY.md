@@ -31,7 +31,7 @@ advisory is made public, the vulnerability is listed in the `Security` section o
 ## Known issues
 
 Security weaknesses that are already known are documented under "Known issues" in each
-[guide](https://arc4u-org.github.io/Arc4u/) and tracked as issues. Check them before reporting.
+[guide](https://docs.arc4u.net/) and tracked as issues. Check them before reporting.
 
 ## Disclaimer
 

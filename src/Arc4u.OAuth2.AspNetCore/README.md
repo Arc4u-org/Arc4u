@@ -26,6 +26,6 @@ app.UseForceOpenId();
 
 ## Documentation
 
-- Guide: [Server authentication](https://arc4u-org.github.io/Arc4u/guides/authentication-server/)
-- API reference: [Arc4u.OAuth2.AspNetCore](https://arc4u-org.github.io/Arc4u/api/Arc4u.OAuth2.AspNetCore.html)
+- Guide: [Server authentication](https://docs.arc4u.net/guides/authentication-server/)
+- API reference: [Arc4u.OAuth2.AspNetCore](https://docs.arc4u.net/api/Arc4u.OAuth2.AspNetCore.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

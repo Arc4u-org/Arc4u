@@ -25,6 +25,6 @@ builder.Services.AddControllers()
 
 ## Documentation
 
-- Guide: [OData](https://arc4u-org.github.io/Arc4u/guides/data/odata.html)
-- API reference: [Arc4u.OData](https://arc4u-org.github.io/Arc4u/api/Arc4u.OData.html)
+- Guide: [OData](https://docs.arc4u.net/guides/data/odata.html)
+- API reference: [Arc4u.OData](https://docs.arc4u.net/api/Arc4u.OData.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

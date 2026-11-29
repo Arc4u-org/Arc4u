@@ -20,6 +20,6 @@ builder.Services.AddKeyedSingleton<IObjectSerialization>("gzip", (_, _) => new J
 
 ## Documentation
 
-- Guide: [Serialization](https://arc4u-org.github.io/Arc4u/guides/caching/serialization.html)
-- API reference: [Arc4u.Serializer](https://arc4u-org.github.io/Arc4u/api/Arc4u.Serializer.html)
+- Guide: [Serialization](https://docs.arc4u.net/guides/caching/serialization.html)
+- API reference: [Arc4u.Serializer](https://docs.arc4u.net/api/Arc4u.Serializer.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

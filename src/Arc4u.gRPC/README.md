@@ -26,6 +26,6 @@ catch (RpcException e)
 
 ## Documentation
 
-- Guide: [gRPC and API versioning](https://arc4u-org.github.io/Arc4u/guides/grpc-versioning/)
-- API reference: [Arc4u.gRPC](https://arc4u-org.github.io/Arc4u/api/Arc4u.gRPC.html)
+- Guide: [gRPC and API versioning](https://docs.arc4u.net/guides/grpc-versioning/)
+- API reference: [Arc4u.gRPC](https://docs.arc4u.net/api/Arc4u.gRPC.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

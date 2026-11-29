@@ -9,7 +9,7 @@ logging, authentication, caching, results, gRPC and data access. It selects tech
 from the .NET ecosystem and adds what applications in an enterprise usually need on top of
 them. It has been used in production for many years.
 
-The current release is Arc4u 9.0.0, which targets `net10.0` and `net11.0`. Upgrading from 8.x? Follow the [migration guide](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html). See [SECURITY.md](SECURITY.md) for the supported versions and [Versioning](https://arc4u-org.github.io/Arc4u/concepts/versioning.html) for how versions and package names work.
+The current release is Arc4u 9.0.0, which targets `net10.0` and `net11.0`. Upgrading from 8.x? Follow the [migration guide](https://docs.arc4u.net/migration/8x-to-9.html). See [SECURITY.md](SECURITY.md) for the supported versions and [Versioning](https://docs.arc4u.net/concepts/versioning.html) for how versions and package names work.
 
 ## Quick start
 
@@ -37,7 +37,7 @@ app.MapGet("/", (ILogger<Program> logger) =>
 app.Run();
 ```
 
-Next: [Getting started](https://arc4u-org.github.io/Arc4u/getting-started/) walks through a first application.
+Next: [Getting started](https://docs.arc4u.net/getting-started/) walks through a first application.
 
 ## Packages
 
@@ -45,53 +45,53 @@ Each package ID below is the name you pass to `dotnet add package`. The area nam
 
 | Area (guide) | Package | Latest version |
 |---|---|---|
-| [Foundation](https://arc4u-org.github.io/Arc4u/concepts/) | `Arc4u` | [![Arc4u](https://img.shields.io/nuget/v/Arc4u?label=)](https://www.nuget.org/packages/Arc4u) |
+| [Foundation](https://docs.arc4u.net/concepts/) | `Arc4u` | [![Arc4u](https://img.shields.io/nuget/v/Arc4u?label=)](https://www.nuget.org/packages/Arc4u) |
 |  | `Arc4u.Core` | [![Arc4u.Core](https://img.shields.io/nuget/v/Arc4u.Core?label=)](https://www.nuget.org/packages/Arc4u.Core) |
 |  | `Arc4u.Threading` | [![Arc4u.Threading](https://img.shields.io/nuget/v/Arc4u.Threading?label=)](https://www.nuget.org/packages/Arc4u.Threading) |
-| [Dependency injection](https://arc4u-org.github.io/Arc4u/guides/dependency-injection/) | `Arc4u.Dependency` | [![Arc4u.Dependency](https://img.shields.io/nuget/v/Arc4u.Dependency?label=)](https://www.nuget.org/packages/Arc4u.Dependency) |
+| [Dependency injection](https://docs.arc4u.net/guides/dependency-injection/) | `Arc4u.Dependency` | [![Arc4u.Dependency](https://img.shields.io/nuget/v/Arc4u.Dependency?label=)](https://www.nuget.org/packages/Arc4u.Dependency) |
 |  | `Arc4u.Dependency.Tool` | [![Arc4u.Dependency.Tool](https://img.shields.io/nuget/v/Arc4u.Dependency.Tool?label=)](https://www.nuget.org/packages/Arc4u.Dependency.Tool) |
-| [Configuration](https://arc4u-org.github.io/Arc4u/guides/configuration/) | `Arc4u.Configuration` | [![Arc4u.Configuration](https://img.shields.io/nuget/v/Arc4u.Configuration?label=)](https://www.nuget.org/packages/Arc4u.Configuration) |
+| [Configuration](https://docs.arc4u.net/guides/configuration/) | `Arc4u.Configuration` | [![Arc4u.Configuration](https://img.shields.io/nuget/v/Arc4u.Configuration?label=)](https://www.nuget.org/packages/Arc4u.Configuration) |
 |  | `Arc4u.Configuration.Decryptor` | [![Arc4u.Configuration.Decryptor](https://img.shields.io/nuget/v/Arc4u.Configuration.Decryptor?label=)](https://www.nuget.org/packages/Arc4u.Configuration.Decryptor) |
 |  | `Arc4u.Configuration.Store` | [![Arc4u.Configuration.Store](https://img.shields.io/nuget/v/Arc4u.Configuration.Store?label=)](https://www.nuget.org/packages/Arc4u.Configuration.Store) |
 |  | `Arc4u.Configuration.Store.EfCore` | [![Arc4u.Configuration.Store.EfCore](https://img.shields.io/nuget/v/Arc4u.Configuration.Store.EfCore?label=)](https://www.nuget.org/packages/Arc4u.Configuration.Store.EfCore) |
-| [Diagnostics](https://arc4u-org.github.io/Arc4u/guides/diagnostics/) | `Arc4u.Diagnostics` | [![Arc4u.Diagnostics](https://img.shields.io/nuget/v/Arc4u.Diagnostics?label=)](https://www.nuget.org/packages/Arc4u.Diagnostics) |
+| [Diagnostics](https://docs.arc4u.net/guides/diagnostics/) | `Arc4u.Diagnostics` | [![Arc4u.Diagnostics](https://img.shields.io/nuget/v/Arc4u.Diagnostics?label=)](https://www.nuget.org/packages/Arc4u.Diagnostics) |
 |  | `Arc4u.Diagnostics.Serilog` | [![Arc4u.Diagnostics.Serilog](https://img.shields.io/nuget/v/Arc4u.Diagnostics.Serilog?label=)](https://www.nuget.org/packages/Arc4u.Diagnostics.Serilog) |
 |  | `Arc4u.Diagnostics.Serilog.Sinks.RealmDb` | [![Arc4u.Diagnostics.Serilog.Sinks.RealmDb](https://img.shields.io/nuget/v/Arc4u.Diagnostics.Serilog.Sinks.RealmDb?label=)](https://www.nuget.org/packages/Arc4u.Diagnostics.Serilog.Sinks.RealmDb) |
-| [Server authentication](https://arc4u-org.github.io/Arc4u/guides/authentication-server/) | `Arc4u.OAuth2` | [![Arc4u.OAuth2](https://img.shields.io/nuget/v/Arc4u.OAuth2?label=)](https://www.nuget.org/packages/Arc4u.OAuth2) |
+| [Server authentication](https://docs.arc4u.net/guides/authentication-server/) | `Arc4u.OAuth2` | [![Arc4u.OAuth2](https://img.shields.io/nuget/v/Arc4u.OAuth2?label=)](https://www.nuget.org/packages/Arc4u.OAuth2) |
 |  | `Arc4u.OAuth2.AspNetCore` | [![Arc4u.OAuth2.AspNetCore](https://img.shields.io/nuget/v/Arc4u.OAuth2.AspNetCore?label=)](https://www.nuget.org/packages/Arc4u.OAuth2.AspNetCore) |
 |  | `Arc4u.OAuth2.AspNetCore.Authentication` | [![Arc4u.OAuth2.AspNetCore.Authentication](https://img.shields.io/nuget/v/Arc4u.OAuth2.AspNetCore.Authentication?label=)](https://www.nuget.org/packages/Arc4u.OAuth2.AspNetCore.Authentication) |
 |  | `Arc4u.Authorization` | [![Arc4u.Authorization](https://img.shields.io/nuget/v/Arc4u.Authorization?label=)](https://www.nuget.org/packages/Arc4u.Authorization) |
-| [Client authentication](https://arc4u-org.github.io/Arc4u/guides/authentication-client/) | `Arc4u.OAuth2.Client` | [![Arc4u.OAuth2.Client](https://img.shields.io/nuget/v/Arc4u.OAuth2.Client?label=)](https://www.nuget.org/packages/Arc4u.OAuth2.Client) |
+| [Client authentication](https://docs.arc4u.net/guides/authentication-client/) | `Arc4u.OAuth2.Client` | [![Arc4u.OAuth2.Client](https://img.shields.io/nuget/v/Arc4u.OAuth2.Client?label=)](https://www.nuget.org/packages/Arc4u.OAuth2.Client) |
 |  | `Arc4u.OAuth2.Client.Authentication` | [![Arc4u.OAuth2.Client.Authentication](https://img.shields.io/nuget/v/Arc4u.OAuth2.Client.Authentication?label=)](https://www.nuget.org/packages/Arc4u.OAuth2.Client.Authentication) |
 |  | `Arc4u.OAuth2.Blazor` | [![Arc4u.OAuth2.Blazor](https://img.shields.io/nuget/v/Arc4u.OAuth2.Blazor?label=)](https://www.nuget.org/packages/Arc4u.OAuth2.Blazor) |
 |  | `Arc4u.OAuth2.AspNetCore.Blazor` | [![Arc4u.OAuth2.AspNetCore.Blazor](https://img.shields.io/nuget/v/Arc4u.OAuth2.AspNetCore.Blazor?label=)](https://www.nuget.org/packages/Arc4u.OAuth2.AspNetCore.Blazor) |
-| [Caching and serialization](https://arc4u-org.github.io/Arc4u/guides/caching/) | `Arc4u.Caching` | [![Arc4u.Caching](https://img.shields.io/nuget/v/Arc4u.Caching?label=)](https://www.nuget.org/packages/Arc4u.Caching) |
+| [Caching and serialization](https://docs.arc4u.net/guides/caching/) | `Arc4u.Caching` | [![Arc4u.Caching](https://img.shields.io/nuget/v/Arc4u.Caching?label=)](https://www.nuget.org/packages/Arc4u.Caching) |
 |  | `Arc4u.Caching.Memory` | [![Arc4u.Caching.Memory](https://img.shields.io/nuget/v/Arc4u.Caching.Memory?label=)](https://www.nuget.org/packages/Arc4u.Caching.Memory) |
 |  | `Arc4u.Caching.Redis` | [![Arc4u.Caching.Redis](https://img.shields.io/nuget/v/Arc4u.Caching.Redis?label=)](https://www.nuget.org/packages/Arc4u.Caching.Redis) |
 |  | `Arc4u.Caching.SqlServer` | [![Arc4u.Caching.SqlServer](https://img.shields.io/nuget/v/Arc4u.Caching.SqlServer?label=)](https://www.nuget.org/packages/Arc4u.Caching.SqlServer) |
 |  | `Arc4u.Caching.Dapr` | [![Arc4u.Caching.Dapr](https://img.shields.io/nuget/v/Arc4u.Caching.Dapr?label=)](https://www.nuget.org/packages/Arc4u.Caching.Dapr) |
 |  | `Arc4u.Serializer` | [![Arc4u.Serializer](https://img.shields.io/nuget/v/Arc4u.Serializer?label=)](https://www.nuget.org/packages/Arc4u.Serializer) |
 |  | `Arc4u.Serializer.JSon` | [![Arc4u.Serializer.JSon](https://img.shields.io/nuget/v/Arc4u.Serializer.JSon?label=)](https://www.nuget.org/packages/Arc4u.Serializer.JSon) |
-| [Results](https://arc4u-org.github.io/Arc4u/guides/results/) | `Arc4u.Results` | [![Arc4u.Results](https://img.shields.io/nuget/v/Arc4u.Results?label=)](https://www.nuget.org/packages/Arc4u.Results) |
+| [Results](https://docs.arc4u.net/guides/results/) | `Arc4u.Results` | [![Arc4u.Results](https://img.shields.io/nuget/v/Arc4u.Results?label=)](https://www.nuget.org/packages/Arc4u.Results) |
 |  | `Arc4u.AspNetCore.Results` | [![Arc4u.AspNetCore.Results](https://img.shields.io/nuget/v/Arc4u.AspNetCore.Results?label=)](https://www.nuget.org/packages/Arc4u.AspNetCore.Results) |
 |  | `Arc4u.FluentValidation` | [![Arc4u.FluentValidation](https://img.shields.io/nuget/v/Arc4u.FluentValidation?label=)](https://www.nuget.org/packages/Arc4u.FluentValidation) |
-| [gRPC and versioning](https://arc4u-org.github.io/Arc4u/guides/grpc-versioning/) | `Arc4u.gRPC` | [![Arc4u.gRPC](https://img.shields.io/nuget/v/Arc4u.gRPC?label=)](https://www.nuget.org/packages/Arc4u.gRPC) |
+| [gRPC and versioning](https://docs.arc4u.net/guides/grpc-versioning/) | `Arc4u.gRPC` | [![Arc4u.gRPC](https://img.shields.io/nuget/v/Arc4u.gRPC?label=)](https://www.nuget.org/packages/Arc4u.gRPC) |
 |  | `Arc4u.AspNetCore.gRpc` | [![Arc4u.AspNetCore.gRpc](https://img.shields.io/nuget/v/Arc4u.AspNetCore.gRpc?label=)](https://www.nuget.org/packages/Arc4u.AspNetCore.gRpc) |
 |  | `Arc4u.AspNetCore.Versioning` | [![Arc4u.AspNetCore.Versioning](https://img.shields.io/nuget/v/Arc4u.AspNetCore.Versioning?label=)](https://www.nuget.org/packages/Arc4u.AspNetCore.Versioning) |
-| [Data access](https://arc4u-org.github.io/Arc4u/guides/data/) | `Arc4u.EfCore` | [![Arc4u.EfCore](https://img.shields.io/nuget/v/Arc4u.EfCore?label=)](https://www.nuget.org/packages/Arc4u.EfCore) |
+| [Data access](https://docs.arc4u.net/guides/data/) | `Arc4u.EfCore` | [![Arc4u.EfCore](https://img.shields.io/nuget/v/Arc4u.EfCore?label=)](https://www.nuget.org/packages/Arc4u.EfCore) |
 |  | `Arc4u.MongoDB` | [![Arc4u.MongoDB](https://img.shields.io/nuget/v/Arc4u.MongoDB?label=)](https://www.nuget.org/packages/Arc4u.MongoDB) |
 |  | `Arc4u.OData` | [![Arc4u.OData](https://img.shields.io/nuget/v/Arc4u.OData?label=)](https://www.nuget.org/packages/Arc4u.OData) |
-| [Dispatcher](https://arc4u-org.github.io/Arc4u/guides/dispatcher/) | `Arc4u.Dispatcher` | [![Arc4u.Dispatcher](https://img.shields.io/nuget/v/Arc4u.Dispatcher?label=)](https://www.nuget.org/packages/Arc4u.Dispatcher) |
+| [Dispatcher](https://docs.arc4u.net/guides/dispatcher/) | `Arc4u.Dispatcher` | [![Arc4u.Dispatcher](https://img.shields.io/nuget/v/Arc4u.Dispatcher?label=)](https://www.nuget.org/packages/Arc4u.Dispatcher) |
 
 Some projects in `src/` are not part of the 9.x package set. The
-[Package support](https://arc4u-org.github.io/Arc4u/guides/package-support.html) page lists
+[Package support](https://docs.arc4u.net/guides/package-support.html) page lists
 which packages ship and which do not.
 
 ## Documentation
 
-- [Documentation site](https://arc4u-org.github.io/Arc4u/): getting started, concepts, guides, API reference and migration from 8.x.
-- [Migrate from 8.x to 9](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html)
-- [Release notes](https://arc4u-org.github.io/Arc4u/releases/)
+- [Documentation site](https://docs.arc4u.net/): getting started, concepts, guides, API reference and migration from 8.x.
+- [Migrate from 8.x to 9](https://docs.arc4u.net/migration/8x-to-9.html)
+- [Release notes](https://docs.arc4u.net/releases/)
 - The site sources are in [`docs/`](docs/).
 
 ## Arc4u.Guidance

@@ -1,7 +1,7 @@
 # Documentation style guide
 
 This guide defines how pages on the Arc4u documentation site
-(https://arc4u-org.github.io/Arc4u/) are organized and written. Follow it together
+(https://docs.arc4u.net/) are organized and written. Follow it together
 with the page templates in [`docs/_templates/`](../_templates/). How to build and
 preview the site is explained in [CONTRIBUTING.md](../../CONTRIBUTING.md#documentation).
 
@@ -102,7 +102,7 @@ your stub, replace every `<...>` placeholder and delete the comment.
   `[!INCLUDE [Changelog](../../CHANGELOG.md)]`. The H1 of `CHANGELOG.md` becomes the page title.
 - Because `CHANGELOG.md` is rendered both on GitHub and inside the site, links from it to
   documentation pages must be absolute site URLs
-  (`https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html`). Relative links to `docs/`
+  (`https://docs.arc4u.net/migration/8x-to-9.html`). Relative links to `docs/`
   break the site build.
 
 ## Front matter

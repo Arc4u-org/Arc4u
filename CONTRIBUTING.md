@@ -61,7 +61,7 @@ to run every test.
 2. Make your change. Keep the pull request focused on one topic.
 3. Add or update tests, and mark them with `[Trait("Category", "CI")]` so that CI runs them.
 4. Document public types and members with XML comments (`<summary>`, `<param>`,
-   `<returns>`). They generate the [API reference](https://arc4u-org.github.io/Arc4u/api/index.html).
+   `<returns>`). They generate the [API reference](https://docs.arc4u.net/api/index.html).
 5. If the change affects how Arc4u is used, update the matching guide under `docs/` and the
    package `README.md` (see below).
 6. Add a line to [`CHANGELOG.md`](CHANGELOG.md) under `## [Unreleased]`, in the matching
@@ -74,7 +74,7 @@ to run every test.
 
 ## Documentation
 
-The documentation site, https://arc4u-org.github.io/Arc4u/, is built with
+The documentation site, https://docs.arc4u.net/, is built with
 [DocFX](https://dotnet.github.io/docfx/) from the Markdown files in [`docs/`](docs/) and from
 the XML comments in `src/`. It is published from `develop/9.0.0`.
 
@@ -135,7 +135,7 @@ reported as warnings.
 
 This section is for maintainers. [`CHANGELOG.md`](CHANGELOG.md) is the single source of release
 notes: the documentation site shows it on its
-[Changelog page](https://arc4u-org.github.io/Arc4u/releases/), and a GitHub Release only links to it.
+[Changelog page](https://docs.arc4u.net/releases/), and a GitHub Release only links to it.
 
 1. In `CHANGELOG.md`, rename `## [Unreleased]` to `## [<version>] - <YYYY-MM-DD>`, add a new empty
    `## [Unreleased]` section above it, and add the link definition of the version at the end of the
@@ -143,7 +143,7 @@ notes: the documentation site shows it on its
 2. Merge that change, publish the NuGet packages, and tag the commit `v<version>`.
 3. Create the GitHub Release from that tag. Its notes are a short summary and a link to the
    version's entry, on GitHub (`CHANGELOG.md`) and on the site
-   (`https://arc4u-org.github.io/Arc4u/releases/`). Do not write the release notes a second time.
+   (`https://docs.arc4u.net/releases/`). Do not write the release notes a second time.
 4. For a major version, also link the migration guide in the release notes.
 
 ## License

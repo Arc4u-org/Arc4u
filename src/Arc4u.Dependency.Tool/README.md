@@ -24,6 +24,6 @@ builder.Services.RegisterTypes();
 
 ## Documentation
 
-- Guide: [Dependency injection](https://arc4u-org.github.io/Arc4u/guides/dependency-injection/)
-- Generated code: [Source generator reference](https://arc4u-org.github.io/Arc4u/guides/dependency-injection/source-generators.html)
+- Guide: [Dependency injection](https://docs.arc4u.net/guides/dependency-injection/)
+- Generated code: [Source generator reference](https://docs.arc4u.net/guides/dependency-injection/source-generators.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

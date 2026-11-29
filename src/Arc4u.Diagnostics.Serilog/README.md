@@ -22,6 +22,6 @@ builder.Host.UseSerilog((context, configuration) => configuration
 
 ## Documentation
 
-- Guide: [Serilog](https://arc4u-org.github.io/Arc4u/guides/diagnostics/serilog.html)
-- API reference: [Arc4u.Diagnostics.Serilog](https://arc4u-org.github.io/Arc4u/api/Arc4u.Diagnostics.Serilog.html)
+- Guide: [Serilog](https://docs.arc4u.net/guides/diagnostics/serilog.html)
+- API reference: [Arc4u.Diagnostics.Serilog](https://docs.arc4u.net/api/Arc4u.Diagnostics.Serilog.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

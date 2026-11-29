@@ -22,6 +22,6 @@ serializer comes from the `Arc4u.Serializer.JSon` package.
 
 ## Documentation
 
-- Guide: [Memory cache](https://arc4u-org.github.io/Arc4u/guides/caching/memory.html)
-- API reference: [Arc4u.Caching.Memory](https://arc4u-org.github.io/Arc4u/api/Arc4u.Caching.Memory.html)
+- Guide: [Memory cache](https://docs.arc4u.net/guides/caching/memory.html)
+- API reference: [Arc4u.Caching.Memory](https://docs.arc4u.net/api/Arc4u.Caching.Memory.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

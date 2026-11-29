@@ -81,7 +81,7 @@
       }
     },
     "sitemap": {
-      "baseUrl": "https://arc4u-org.github.io/Arc4u/"
+      "baseUrl": "https://docs.arc4u.net/"
     },
     "template": [ "default", "modern", "template" ]
   }

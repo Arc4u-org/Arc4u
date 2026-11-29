@@ -24,6 +24,6 @@ This registers the policies `ReadOrders`, `Sales:ReadOrders` and `OrdersAccess`,
 
 ## Documentation
 
-- Guide: [Claims and authorization](https://arc4u-org.github.io/Arc4u/guides/authentication-server/claims-and-authorization.html)
-- API reference: [Arc4u.Authorization](https://arc4u-org.github.io/Arc4u/api/Arc4u.Authorization.html)
+- Guide: [Claims and authorization](https://docs.arc4u.net/guides/authentication-server/claims-and-authorization.html)
+- API reference: [Arc4u.Authorization](https://docs.arc4u.net/api/Arc4u.Authorization.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

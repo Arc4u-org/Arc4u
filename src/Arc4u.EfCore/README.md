@@ -22,6 +22,6 @@ var orders = await graph.ApplySetReferences(db.Orders).ToListAsync();
 
 ## Documentation
 
-- Guide: [Entity Framework Core](https://arc4u-org.github.io/Arc4u/guides/data/efcore.html)
-- API reference: [Arc4u.EfCore](https://arc4u-org.github.io/Arc4u/api/Arc4u.EfCore.html)
+- Guide: [Entity Framework Core](https://docs.arc4u.net/guides/data/efcore.html)
+- API reference: [Arc4u.EfCore](https://docs.arc4u.net/api/Arc4u.EfCore.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

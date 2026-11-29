@@ -23,6 +23,6 @@ builder.Host.UseSerilog((context, configuration) => configuration
 
 ## Documentation
 
-- Guide: [Client-side log storage](https://arc4u-org.github.io/Arc4u/guides/diagnostics/frontend-logging.html)
-- API reference: [Arc4u.Diagnostics.Serilog.Sinks.RealmDb](https://arc4u-org.github.io/Arc4u/api/Arc4u.Diagnostics.Serilog.Sinks.RealmDb.html)
+- Guide: [Client-side log storage](https://docs.arc4u.net/guides/diagnostics/frontend-logging.html)
+- API reference: [Arc4u.Diagnostics.Serilog.Sinks.RealmDb](https://docs.arc4u.net/api/Arc4u.Diagnostics.Serilog.Sinks.RealmDb.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

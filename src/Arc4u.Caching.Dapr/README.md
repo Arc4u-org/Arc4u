@@ -21,6 +21,6 @@ application needs a Dapr sidecar and a state store component with that name.
 
 ## Documentation
 
-- Guide: [Dapr cache](https://arc4u-org.github.io/Arc4u/guides/caching/dapr.html)
-- API reference: [Arc4u.Caching.Dapr](https://arc4u-org.github.io/Arc4u/api/Arc4u.Caching.Dapr.html)
+- Guide: [Dapr cache](https://docs.arc4u.net/guides/caching/dapr.html)
+- API reference: [Arc4u.Caching.Dapr](https://docs.arc4u.net/api/Arc4u.Caching.Dapr.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

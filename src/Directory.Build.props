@@ -19,7 +19,7 @@
     <Copyright>Copyright 2021-2026 Gilles Flisch and the Arc4u contributors</Copyright>
     <PackageIcon>Arc4u.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
-    <PackageProjectUrl>https://arc4u-org.github.io/Arc4u/</PackageProjectUrl>
+    <PackageProjectUrl>https://docs.arc4u.net/</PackageProjectUrl>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <RepositoryUrl>https://github.com/Arc4u-org/Arc4u</RepositoryUrl>
     <RepositoryType>git</RepositoryType>

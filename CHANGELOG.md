@@ -4,7 +4,7 @@ All notable changes to the Arc4u packages are documented in this file. The forma
 [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). Since 8.0.0, Arc4u follows
 [semantic versioning](https://semver.org/spec/v2.0.0.html); earlier versions used a
 `major.breaking.dotnet.minor` scheme tied to the .NET version (see
-[Versioning](https://arc4u-org.github.io/Arc4u/concepts/versioning.html)).
+[Versioning](https://docs.arc4u.net/concepts/versioning.html)).
 
 Up to 8.3.2 the packages were named `Arc4u.Standard.*`; from 9.0.0 they are named `Arc4u.*`.
 Dates are the dates the version was published on NuGet. Published versions without an entry had
@@ -183,7 +183,7 @@ no release notes.
 ## [9.0.0] - 2026-11-10
 
 Arc4u 9.0.0 contains breaking changes: follow the
-[migration guide from 8.x to 9](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html).
+[migration guide from 8.x to 9](https://docs.arc4u.net/migration/8x-to-9.html).
 
 ### Added
 
@@ -245,7 +245,7 @@ Arc4u 9.0.0 contains breaking changes: follow the
   `JsonSerialization` accepts a `JsonSerializerContext`. The packages build without trimming or AOT
   analyzer warnings, and a warning is now a build error. The `Arc4u.AotPublishTest` sample references
   every AOT-compatible package and, published with `PublishAot=true`, fails on any warning in Arc4u code.
-  [Native AOT and trimming](https://arc4u-org.github.io/Arc4u/guides/native-aot.html) lists the status of
+  [Native AOT and trimming](https://docs.arc4u.net/guides/native-aot.html) lists the status of
   each package and the APIs to use ([#277](https://github.com/Arc4u-org/Arc4u/issues/277)).
 - `Arc4u.Configuration.Store`: `AddFromConfiguration(key, section => section.Get<T>())`, which lets the
   application's configuration binding generator bind a persisted section. `Add<T>(key)` binds with
@@ -309,25 +309,25 @@ Arc4u 9.0.0 contains breaking changes: follow the
 - Packages are now licensed under `Apache-2.0` in their NuGet metadata, matching the `LICENSE`
   file; earlier versions declared `MIT`.
 - Packages renamed from `Arc4u.Standard.*` to `Arc4u.*` (assembly names too). See
-  [Package renames](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#package-renames).
+  [Package renames](https://docs.arc4u.net/migration/8x-to-9.html#package-renames).
 - Target frameworks: `net10.0` and `net11.0`. See
-  [Target frameworks](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#target-frameworks).
+  [Target frameworks](https://docs.arc4u.net/migration/8x-to-9.html#target-frameworks).
 - Dependency injection uses the keyed services of `Microsoft.Extensions.DependencyInjection`
   instead of `IContainer`. See
-  [IContainer replaced by keyed services](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#icontainer-replaced-by-keyed-services).
+  [IContainer replaced by keyed services](https://docs.arc4u.net/migration/8x-to-9.html#icontainer-replaced-by-keyed-services).
 - Errors are returned as FluentResults `Result` values instead of `Messages` and `AppException`:
   `ITokenProvider.GetTokenAsync` and `ICredentialTokenProvider.GetTokenAsync` return
   `ValueTask<Result<TokenInfo>>`, and `IAppPrincipalFactory.CreatePrincipalAsync` returns
   `Result<AppPrincipal>`. See
-  [Message and Messages replaced by ProblemDetails](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#message-and-messages-replaced-by-problemdetails).
+  [Message and Messages replaced by ProblemDetails](https://docs.arc4u.net/migration/8x-to-9.html#message-and-messages-replaced-by-problemdetails).
 - Authentication settings: the OpenID Connect settings are registered under the name `Cookies`,
   the `AuthenticationType` and settings-key configuration entries are removed, events classes are
   registered in the service collection, and `IClaimsFiller.GetAsync` takes only the identity. See
-  [Authentication settings refactoring](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#authentication-settings-refactoring).
+  [Authentication settings refactoring](https://docs.arc4u.net/migration/8x-to-9.html#authentication-settings-refactoring).
 - Logging: `Technical()`, `Business()` and `Monitoring()` return an `ILoggerWrapper<T>` and use the
   standard `Log…` methods; the logging is based on source-generated `LoggerMessage` methods
   ([#150](https://github.com/Arc4u-org/Arc4u/pull/150)). See
-  [Fluent logging API](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#fluent-logging-api).
+  [Fluent logging API](https://docs.arc4u.net/migration/8x-to-9.html#fluent-logging-api).
 - `JwtHttpHandler` is generic (`JwtHttpHandler<T>`).
 - `OnFailed` and `OnFailedAsync` callbacks receive an `IReadOnlyCollection<IError>`; passing an
   asynchronous lambda to a synchronous `OnSuccess`, `OnFailed`, `OnSuccessNull` or `OnSuccessNotNull`
@@ -347,7 +347,7 @@ Arc4u 9.0.0 contains breaking changes: follow the
   `Certificate` is renamed `DataProtectionCertificate`.
 - The default `Authentication:TokenCache:MaxTime` is 50 minutes instead of 20.
 - Uses System.Text.Json only. See
-  [Newtonsoft.Json replaced by System.Text.Json](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#newtonsoftjson-replaced-by-systemtextjson).
+  [Newtonsoft.Json replaced by System.Text.Json](https://docs.arc4u.net/migration/8x-to-9.html#newtonsoftjson-replaced-by-systemtextjson).
 - The authentication cookie expires after the shorter of `AuthenticationTicketTtl` and
   `RefreshTokenLifetime`, and its maximum age is `RefreshTokenLifetime`.
 - Dapr packages updated to 1.18.
@@ -373,7 +373,7 @@ Arc4u 9.0.0 contains breaking changes: follow the
   `AddAuthenticationCookie` call `AddTokenProvidersSignOut()`, so a provider that cannot be resolved does
   not prevent the sign-out of the others. `AzureADOboTokenProvider` keeps an `OboTokenCacheIndex` in the
   cache: add it to your `JsonSerializerContext` if the cache serializer uses one. See
-  [Other API changes](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#other-api-changes)
+  [Other API changes](https://docs.arc4u.net/migration/8x-to-9.html#other-api-changes)
   ([#113](https://github.com/Arc4u-org/Arc4u/issues/113)).
 - `BlazorMsalTokenProvider` takes the public `IAccessTokenProvider` instead of
   `IAccessTokenProviderAccessor`, an internal API of `Microsoft.AspNetCore.Components.WebAssembly.Authentication`
@@ -449,7 +449,7 @@ Arc4u 9.0.0 contains breaking changes: follow the
 - `Arc4u.Diagnostics`: `AddSystemMonitoring()`, `SystemResources`, `CpuData` and `MonitoringMessages.LogMonitoring`,
   which log the CPU and memory usage of the process every ten seconds. Collect the `System.Runtime` meter with
   OpenTelemetry instead. See
-  [Log CPU and memory usage](https://arc4u-org.github.io/Arc4u/guides/diagnostics/index.html#log-cpu-and-memory-usage).
+  [Log CPU and memory usage](https://docs.arc4u.net/guides/diagnostics/index.html#log-cpu-and-memory-usage).
 
 ### Removed
 
@@ -461,20 +461,20 @@ Arc4u 9.0.0 contains breaking changes: follow the
   `WindowInterop`, `SecureCache`, `SetCultureUIExtensions` and the `Authenticate.html`, `CreatePopupWindow.js`
   and `GetToken.html` static assets, with the `Blazored.LocalStorage` dependency. Removed from
   `Arc4u.OAuth2.AspNetCore.Blazor`: `BlazorController` and its log messages (event ids 9160 to 9162). See the
-  [migration guide](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#other-removed-apis).
+  [migration guide](https://docs.arc4u.net/migration/8x-to-9.html#other-removed-apis).
 - `Arc4u`: `TimeZoneContext`, `InitializeTimeZoneContext()`, the `DateTime` extension methods `AsLocalTime()`,
   `AsUniversalTime()` and `SubtractWithDaylightTime(DateTime)`, and the `TimeSpan` extension methods
   `GetDueTimeOfDay()` and `GetDueTimeOfDay(DateTime)`, which read the static `TimeZoneContext.Current`.
   `TimeZoneContext.GetDaylightChanges` also returned wrong dates on Linux and macOS (2026-03-01 instead of 2026-03-29
   for Brussels) and threw for southern hemisphere time zones. Register a `ZonedTimeProvider` with
   `AddZonedTimeProvider()`, inject the `TimeProvider` and use the overloads that take it (see the
-  [migration guide](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#other-removed-apis)).
+  [migration guide](https://docs.arc4u.net/migration/8x-to-9.html#other-removed-apis)).
 
 - `AddMonitoringTimeElapsed()` and `LogMonitoringTimeElapsedMiddleware` (`Arc4u.OAuth2.AspNetCore`),
   `AddGrpcMonitoringTimeElapsed()` and `LogGrpcMonitoringTimeElapsedMiddleware` (`Arc4u.AspNetCore.gRpc`),
   and the `LogTimeToCompleteCall` and `TimeToCompleteMethodCall` log messages: the server spans and the
   `http.server.request.duration` metric of ASP.NET Core already record the duration of every request. See
-  [Request timing middleware removed](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#request-timing-middleware-removed).
+  [Request timing middleware removed](https://docs.arc4u.net/migration/8x-to-9.html#request-timing-middleware-removed).
 - `IApplicationContext.ActivityID`: the `ActivityId` log property is the trace id of the current
   `System.Diagnostics.Activity` (OpenTelemetry), added by the logger when an activity exists
   ([#222](https://github.com/Arc4u-org/Arc4u/issues/222)).
@@ -488,7 +488,7 @@ Arc4u 9.0.0 contains breaking changes: follow the
   (`Arc4u.Standard.Serializer.Protobuf`, `Arc4u.Standard.Serializer.ProtobufV2`) and
   `Arc4u.Standard.Diagnostics.TraceListeners`.
 - MSAL desktop support (`Arc4u.Standard.OAuth2.Msal`). See
-  [MSAL status](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#msal-status).
+  [MSAL status](https://docs.arc4u.net/migration/8x-to-9.html#msal-status).
 - `IContainer`, `IContainerRegistry`, `IContainerResolve`, `ComponentModelContainer`,
   `DependencyContext` and the `Arc4u.Standard.Dependency.ComponentModel` package.
 - `Message`, `Messages`, `MessageType`, `LocalizedMessage` and `AppException`, and the
@@ -504,7 +504,7 @@ Arc4u 9.0.0 contains breaking changes: follow the
   `Graph<T>`, `Bound<T>`, `Interval<T>`, `Period`, `BoundType` and `BoundDirection`: these types are
   serialized with System.Text.Json, including with a source-generated `JsonSerializerContext`
   ([#278](https://github.com/Arc4u-org/Arc4u/issues/278)). See
-  [Newtonsoft.Json replaced by System.Text.Json](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#newtonsoftjson-replaced-by-systemtextjson).
+  [Newtonsoft.Json replaced by System.Text.Json](https://docs.arc4u.net/migration/8x-to-9.html#newtonsoftjson-replaced-by-systemtextjson).
 - The AutoMapper dependency of `Arc4u.Diagnostics.Serilog.Sinks.RealmDb`.
 - The change-tracking concept, obsolete with a domain-centric approach
   ([#266](https://github.com/Arc4u-org/Arc4u/issues/266)): the `Arc4u.Standard.Data` package
@@ -513,7 +513,7 @@ Arc4u 9.0.0 contains breaking changes: follow the
   `ChangeGraphTracker` and `PersisteChangeExtension` in `Arc4u.EfCore`, and the `IsInsert`,
   `IsUpdate`, `IsDelete`, `IsNone` rules and `ValidatorPredicates` in `Arc4u.FluentValidation`.
   `Graph<T>` and `GraphExtension` are kept. See
-  [Arc4u.Data and change tracking removed](https://arc4u-org.github.io/Arc4u/migration/8x-to-9.html#arc4udata-and-change-tracking-removed).
+  [Arc4u.Data and change tracking removed](https://docs.arc4u.net/migration/8x-to-9.html#arc4udata-and-change-tracking-removed).
 - `Arc4u.gRPC`: `ClientErrorInterceptor`. With `Grpc.Net.Client` it converted almost nothing, since a
   call fails when it is awaited, after the interceptor returned. Catch the `RpcException` and use
   `ToResult()` to get the server's ProblemDetails back.
@@ -916,7 +916,7 @@ Entra ID, Azure AD B2C, ADFS, Keycloak and ForgeRock). The settings are simplifi
 ### Added
 
 - `Arc4u.Standard.Configuration.Decryptor`: decrypts encrypted configuration values on the fly. See
-  [Configuration](https://arc4u-org.github.io/Arc4u/guides/configuration/).
+  [Configuration](https://docs.arc4u.net/guides/configuration/).
 - Code analysis rules (`.editorconfig` of ASP.NET Core).
 
 ### Changed

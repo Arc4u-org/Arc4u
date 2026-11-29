@@ -21,6 +21,6 @@ logger.Business().Add("OrderId", 42).LogInformation("Order shipped");
 
 ## Documentation
 
-- Guide: [Diagnostics and logging](https://arc4u-org.github.io/Arc4u/guides/diagnostics/)
-- API reference: [Arc4u.Diagnostics](https://arc4u-org.github.io/Arc4u/api/Arc4u.Diagnostics.html)
+- Guide: [Diagnostics and logging](https://docs.arc4u.net/guides/diagnostics/)
+- API reference: [Arc4u.Diagnostics](https://docs.arc4u.net/api/Arc4u.Diagnostics.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

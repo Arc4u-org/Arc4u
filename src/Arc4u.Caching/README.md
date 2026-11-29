@@ -25,6 +25,6 @@ The providers and a serializer must also be registered: see the guide.
 
 ## Documentation
 
-- Guide: [Caching](https://arc4u-org.github.io/Arc4u/guides/caching/)
-- API reference: [Arc4u.Caching](https://arc4u-org.github.io/Arc4u/api/Arc4u.Caching.html)
+- Guide: [Caching](https://docs.arc4u.net/guides/caching/)
+- API reference: [Arc4u.Caching](https://docs.arc4u.net/api/Arc4u.Caching.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

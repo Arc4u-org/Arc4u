@@ -25,6 +25,6 @@ await notifier.PublishWhenAllAsync(new OrderPlaced(42), cancellationToken);
 
 ## Documentation
 
-- Guide: [Dispatcher](https://arc4u-org.github.io/Arc4u/guides/dispatcher/)
-- API reference: [Arc4u.Dispatcher.Notification](https://arc4u-org.github.io/Arc4u/api/Arc4u.Dispatcher.Notification.html)
+- Guide: [Dispatcher](https://docs.arc4u.net/guides/dispatcher/)
+- API reference: [Arc4u.Dispatcher.Notification](https://docs.arc4u.net/api/Arc4u.Dispatcher.Notification.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

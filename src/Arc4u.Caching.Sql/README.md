@@ -22,6 +22,6 @@ The `Caching` section declares the cache with `"Kind": "Sql"` and the settings `
 
 ## Documentation
 
-- Guide: [SQL Server cache](https://arc4u-org.github.io/Arc4u/guides/caching/sql-server.html)
-- API reference: [Arc4u.Caching.Sql](https://arc4u-org.github.io/Arc4u/api/Arc4u.Caching.Sql.html)
+- Guide: [SQL Server cache](https://docs.arc4u.net/guides/caching/sql-server.html)
+- API reference: [Arc4u.Caching.Sql](https://docs.arc4u.net/api/Arc4u.Caching.Sql.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)

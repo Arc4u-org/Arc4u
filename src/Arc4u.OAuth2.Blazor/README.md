@@ -37,6 +37,6 @@ builder.Services.AddSingleton<IConfigureOptions<AuthenticationStateDeserializati
 
 ## Documentation
 
-- Guide: [Blazor](https://arc4u-org.github.io/Arc4u/guides/authentication-client/blazor.html)
-- API reference: [Arc4u.Blazor](https://arc4u-org.github.io/Arc4u/api/Arc4u.Blazor.html)
+- Guide: [Blazor](https://docs.arc4u.net/guides/authentication-client/blazor.html)
+- API reference: [Arc4u.Blazor](https://docs.arc4u.net/api/Arc4u.Blazor.html)
 - Source and issues: [github.com/Arc4u-org/Arc4u](https://github.com/Arc4u-org/Arc4u)
