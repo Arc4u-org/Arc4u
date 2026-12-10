@@ -8,6 +8,8 @@
     <PackageReference Include="System.IdentityModel.Tokens.Jwt" />
     <PackageReference Include="Microsoft.Extensions.Hosting" />
     <PackageReference Include="Microsoft.Extensions.Http" />
+    <!-- Lifts the transitive version from Microsoft.IdentityModel.Tokens (10.0.2, vulnerable) for every project built on Arc4u.OAuth2. -->
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Arc4u.Caching\Arc4u.Caching.csproj" />

@@ -9,7 +9,7 @@ logging, authentication, caching, results, gRPC and data access. It selects tech
 from the .NET ecosystem and adds what applications in an enterprise usually need on top of
 them. It has been used in production for many years.
 
-The current release is Arc4u 9.0.0, which targets `net10.0` and `net11.0`. Upgrading from 8.x? Follow the [migration guide](https://docs.arc4u.net/migration/8x-to-9.html). See [SECURITY.md](SECURITY.md) for the supported versions and [Versioning](https://docs.arc4u.net/concepts/versioning.html) for how versions and package names work.
+The current release is Arc4u 9.1.1, which targets `net10.0` and `net11.0`. Upgrading from 8.x? Follow the [migration guide](https://docs.arc4u.net/migration/8x-to-9.html). See [SECURITY.md](SECURITY.md) for the supported versions and [Versioning](https://docs.arc4u.net/concepts/versioning.html) for how versions and package names work.
 
 ## Quick start
 

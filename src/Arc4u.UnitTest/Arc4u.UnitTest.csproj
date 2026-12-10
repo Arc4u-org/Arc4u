@@ -45,7 +45,6 @@
   </ItemGroup>
   <ItemGroup Condition=" '$(TargetFramework)' == 'net10.0' ">
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
-    <PackageReference Include="Microsoft.CodeAnalysis.CSharp.SourceGenerators.Testing.XUnit" />
     <ProjectReference Include="..\Arc4u.Dependency.Tool\Arc4u.Dependency.Tool.csproj" />
     <PackageReference Include="Microsoft.CodeAnalysis.CSharp.Workspaces" PrivateAssets="all"/>
     <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />

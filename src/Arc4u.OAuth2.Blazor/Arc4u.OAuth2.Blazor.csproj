@@ -9,6 +9,10 @@
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Authentication" />
     <PackageReference Include="Microsoft.Extensions.Http" />
   </ItemGroup>
+  <ItemGroup Condition=" '$(TargetFramework)' == 'net10.0' ">
+    <!-- Lifts the transitive version from Microsoft.AspNetCore.Components.Forms 10.0.0 (vulnerable). -->
+    <PackageReference Include="Microsoft.Extensions.Validation" />
+  </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Arc4u.OAuth2.Client\Arc4u.OAuth2.Client.csproj" />
   </ItemGroup>
