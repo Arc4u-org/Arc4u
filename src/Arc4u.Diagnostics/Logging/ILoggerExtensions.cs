@@ -20,6 +20,8 @@ public static class ILoggerExtensions
 {
     private const string BadUsageMessage = "Bad Arc4u usage. The logger is not an Arc4u logger: register it with services.AddILogger() from Arc4u.Diagnostics.";
 
+    private const string MonitoringObsoleteMessage = "Monitoring() is deprecated and will be removed in a future major version. Record measurements with System.Diagnostics.Metrics and OpenTelemetry, or call Category(MessageCategory.Monitoring) to keep writing log entries in the Monitoring category (see https://docs.arc4u.net/guides/diagnostics/index.html#choose-the-category-and-add-properties).";
+
     /// <summary>Starts a log entry in the <see cref="MessageCategory.Technical"/> category (messages for IT people).</summary>
     /// <typeparam name="T">The category type of the logger.</typeparam>
     /// <param name="logger">The logger, which must be an <see cref="ILoggerWrapper{T}"/>.</param>
@@ -57,20 +59,24 @@ public static class ILoggerExtensions
         logger is ILoggerWrapper<T> loggerWraper ? loggerWraper.SetContext(nameof(MessageCategory.Business), methodName) : throw new InvalidOperationException(BadUsageMessage);
 
     /// <summary>Starts a log entry in the <see cref="MessageCategory.Monitoring"/> category (monitoring purposes).</summary>
+    /// <remarks>Obsolete: record measurements with <c>System.Diagnostics.Metrics</c>, or call <see cref="Category{T}(ILogger{T}, MessageCategory, string)"/> with <see cref="MessageCategory.Monitoring"/>.</remarks>
     /// <typeparam name="T">The category type of the logger.</typeparam>
     /// <param name="logger">The logger, which must be an <see cref="ILoggerWrapper{T}"/>.</param>
     /// <param name="methodName">The name of the calling member; filled in by the compiler.</param>
     /// <returns>The logger wrapper positioned on the Monitoring category.</returns>
     /// <exception cref="InvalidOperationException"><paramref name="logger"/> is not an Arc4u <see cref="ILoggerWrapper{T}"/>.</exception>
+    [Obsolete(MonitoringObsoleteMessage)]
     public static ILoggerWrapper<T> Monitoring<T>(this ILogger<T> logger, [CallerMemberName] string methodName = "") =>
         logger is ILoggerWrapper<T> loggerWraper ? loggerWraper.SetContext(nameof(MessageCategory.Monitoring), methodName) : throw new InvalidOperationException(BadUsageMessage);
 
     /// <summary>Starts a log entry in the <see cref="MessageCategory.Monitoring"/> category for a non-generic <see cref="ILogger"/>, using <paramref name="specificType"/> as the source context.</summary>
+    /// <remarks>Obsolete: record measurements with <c>System.Diagnostics.Metrics</c>, or call <see cref="Category(ILogger, MessageCategory, Type, string)"/> with <see cref="MessageCategory.Monitoring"/>.</remarks>
     /// <param name="logger">The non-generic logger, which must be an <see cref="ILoggerWrapper{T}"/> of <see cref="DefaultLogger"/>.</param>
     /// <param name="specificType">The type written in the <see cref="LoggingConstants.Class"/> property.</param>
     /// <param name="methodName">The name of the calling member; filled in by the compiler.</param>
     /// <returns>The logger wrapper positioned on the Monitoring category.</returns>
     /// <exception cref="InvalidOperationException"><paramref name="logger"/> is not an Arc4u <see cref="ILoggerWrapper{T}"/> of <see cref="DefaultLogger"/>.</exception>
+    [Obsolete(MonitoringObsoleteMessage)]
     public static ILoggerWrapper<DefaultLogger> Monitoring(this ILogger logger, Type specificType, [CallerMemberName] string methodName = "") =>
         logger is ILoggerWrapper<DefaultLogger> loggerWraper ? loggerWraper.SetContext(nameof(MessageCategory.Monitoring), methodName, specificType) : throw new InvalidOperationException(BadUsageMessage);
 

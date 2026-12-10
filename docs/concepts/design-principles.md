@@ -44,7 +44,7 @@ gaps.
 |---|---|---|
 | Dependency injection | `Microsoft.Extensions.DependencyInjection`, including keyed services | The [`[Export]` attribute](glossary.md#export-attribute) and source generators that write the registrations. |
 | Configuration | `IConfiguration` and the options pattern | Configuration providers that decrypt secrets, and a configuration store. |
-| Logging | `Microsoft.Extensions.Logging` (`ILogger`), with Serilog as provider | A fluent API on `ILogger` (`Technical()`, `Business()`, `Monitoring()`) and Serilog sinks. |
+| Logging | `Microsoft.Extensions.Logging` (`ILogger`), with Serilog as provider | A fluent API on `ILogger` (`Technical()`, `Business()`, `Category(...)`) and Serilog sinks. |
 | Tracing | `System.Diagnostics.ActivitySource` | Activities for caching, principal creation and token acquisition. |
 | Authentication | The ASP.NET Core JwtBearer, OpenID Connect and cookie handlers | Setup from configuration, the [AppPrincipal](glossary.md#appprincipal) and [token providers](glossary.md#token-provider). |
 | Caching | `IDistributedCache` implementations (memory, Redis, SQL Server) and the Dapr client | [Named caches](glossary.md#named-cache) selected in configuration, with serialization. |

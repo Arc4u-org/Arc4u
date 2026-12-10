@@ -45,7 +45,7 @@ public class CategoryFilterTests
 
         logger.Technical().LogInformation("technical");
         logger.Business().LogInformation("business");
-        logger.Monitoring().LogInformation("monitoring");
+        logger.Category(MessageCategory.Monitoring).LogInformation("monitoring");
 
         filtered.Events.Should().HaveCount(3);
     }
@@ -58,7 +58,7 @@ public class CategoryFilterTests
 
         logger.Technical().LogInformation("technical");
         logger.Business().LogInformation("business");
-        logger.Monitoring().LogInformation("monitoring");
+        logger.Category(MessageCategory.Monitoring).LogInformation("monitoring");
 
         filtered.Events.Select(e => e.MessageTemplate.Text).Should().Equal("business", "monitoring");
     }
@@ -71,7 +71,7 @@ public class CategoryFilterTests
 
         logger.Technical().LogInformation("technical");
         logger.Business().LogInformation("business");
-        logger.Monitoring().LogInformation("monitoring");
+        logger.Category(MessageCategory.Monitoring).LogInformation("monitoring");
 
         all.Events.Select(e => Helper.ExtractEventInfo(e).Category)
            .Should().Equal(MessageCategory.Technical, MessageCategory.Business, MessageCategory.Monitoring);

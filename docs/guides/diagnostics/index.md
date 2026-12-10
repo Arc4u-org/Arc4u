@@ -31,7 +31,7 @@ flowchart LR
 
 | Package | Use it for |
 |---|---|
-| `Arc4u.Diagnostics` | The fluent API (`Technical()`, `Business()`, `Monitoring()`, `Add`, `AddIf`, ...), `AddILogger`, the process monitoring (`AddSystemMonitoring`, obsolete) and the `IActivitySourceFactory` used for OpenTelemetry traces. |
+| `Arc4u.Diagnostics` | The fluent API (`Technical()`, `Business()`, `Category(...)`, `Add`, `AddIf`, ...; `Monitoring()` is obsolete), `AddILogger`, the process monitoring (`AddSystemMonitoring`, obsolete) and the `IActivitySourceFactory` used for OpenTelemetry traces. |
 | `Arc4u.Diagnostics.Serilog` | A one-line text formatter, the category filter and anonymizer sinks, and the helper that reads the Arc4u properties from a Serilog event. See [Serilog](serilog.md). |
 | `Arc4u.Diagnostics.Serilog.Sinks.RealmDb` | Sinks that keep the log entries in a Realm database or in memory, so a client application can show its own logs. See [Client-side log storage](frontend-logging.md). |
 
@@ -126,11 +126,11 @@ The logger adds these properties to each entry (the names are constants of <xref
 
 ### Choose the category and add properties
 
-`Technical()`, `Business()` and `Monitoring()` are extension methods on `ILogger<T>`. Each one selects the category and returns an <xref:Arc4u.Diagnostics.ILoggerWrapper`1> on which you chain `Add...` methods, then finish with any standard `Log...` method (`LogTrace`, `LogDebug`, `LogInformation`, `LogWarning`, `LogError`, `LogCritical`, `Log`).
+`Technical()` and `Business()` are extension methods on `ILogger<T>`. Each one selects the category and returns an <xref:Arc4u.Diagnostics.ILoggerWrapper`1> on which you chain `Add...` methods, then finish with any standard `Log...` method (`LogTrace`, `LogDebug`, `LogInformation`, `LogWarning`, `LogError`, `LogCritical`, `Log`).
 
 ```mermaid
 flowchart LR
-    Start["ILogger#lt;T#gt;"] --> Category["Technical() / Business() / Monitoring()"]
+    Start["ILogger#lt;T#gt;"] --> Category["Technical() / Business() / Category(...)"]
     Category --> Add["Add / AddIf / AddOrReplace / AddStackTrace / AddMemoryUsage<br/>(zero or more)"]
     Add --> Add
     Category --> Log["LogInformation(...) and the other Log methods"]
@@ -170,6 +170,9 @@ The values of the message template (`{Duration}` above) are also written as prop
 
 > [!NOTE]
 > The properties are written with the next entry only. See [Properties belong to one entry](#properties-belong-to-one-entry).
+
+> [!WARNING]
+> `Monitoring()` is obsolete and will be removed in a future major version. A measurement (a duration, a counter, a resource usage) belongs on a `System.Diagnostics.Metrics` instrument collected with OpenTelemetry, not in a log entry. To keep writing log entries in the Monitoring category, call `logger.Category(MessageCategory.Monitoring)` instead. The <xref:Arc4u.Diagnostics.MessageCategory> value `Monitoring` stays, so the category filters in your configuration keep working.
 
 ### Add your own category
 
@@ -366,7 +369,7 @@ A provider you registered under `"Transient"` before is kept; it must not have s
 The entry carries these properties: `TotalCpuUsed`, `PrivilegedCpuUsed` and `UserCpuUsed` (percent of the CPU capacity of all processors since the previous measure), and `WorkingSet`, `NonPagedSystemMemory`, `PagedMemory`, `PagedSystemMemory`, `PrivateMemory` and `VirtualMemoryMemory` (bytes, as reported by `System.Diagnostics.Process`). A real entry, as written by the text formatter:
 
 ```text
-29/09/2026 14:51:14,024  Information   Technical   21459  8   Arc4u.Diagnostics.Monitoring.SystemResources - CollectData - Cpu & Memory - {"TotalCpuUsed":0.11178381082593415,"PrivilegedCpuUsed":0.037256095413329,"UserCpuUsed":0.07455391315139101,"WorkingSet":77561856,"NonPagedSystemMemory":0,"PagedMemory":0,"PagedSystemMemory":0,"PrivateMemory":0,"VirtualMemoryMemory":462388707328}
+29/09/2026 14:51:14,024  Information   Monitoring  21459  8   Arc4u.Diagnostics.Monitoring.SystemResources - CollectData - Cpu & Memory - {"TotalCpuUsed":0.11178381082593415,"PrivilegedCpuUsed":0.037256095413329,"UserCpuUsed":0.07455391315139101,"WorkingSet":77561856,"NonPagedSystemMemory":0,"PagedMemory":0,"PagedSystemMemory":0,"PrivateMemory":0,"VirtualMemoryMemory":462388707328}
 ```
 
 #### Replace it with OpenTelemetry metrics

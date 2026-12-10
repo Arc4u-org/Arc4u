@@ -29,7 +29,9 @@ public class NullLoggerRapperTests
         var logger = fixture.Create<ILogger<CategorySerilogTesters>>();
         Assert.NotNull(logger.Technical());
         Assert.NotNull(logger.Business());
+#pragma warning disable CS0618 // Monitoring() is obsolete: keep testing it until it is removed.
         Assert.NotNull(logger.Monitoring());
+#pragma warning restore CS0618
         logger.Technical().LogDebug("Test");
         logger.Technical().LogInformation("Test");
         logger.Technical().LogWarning("Test");

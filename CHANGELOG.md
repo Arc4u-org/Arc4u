@@ -129,6 +129,14 @@ no release notes.
   `AddOidcAuthentication` or the application. The session-fixation check of `RenewAsync` reads the encrypted ticket;
   an entry it cannot decrypt holds no ticket to compare with, like a missing one.
 
+### Deprecated
+
+- `Arc4u.Diagnostics`: the `Monitoring()` extension methods on `ILogger<T>` and `ILogger`. Record measurements
+  with `System.Diagnostics.Metrics` and OpenTelemetry, or call `Category(MessageCategory.Monitoring)` to keep
+  writing log entries in the Monitoring category. `MessageCategory.Monitoring` is not deprecated, so the
+  category filters in the configuration keep working. See
+  [Choose the category and add properties](https://docs.arc4u.net/guides/diagnostics/index.html#choose-the-category-and-add-properties).
+
 ### Fixed
 
 - `Arc4u.OAuth2.AspNetCore.Authentication`: `AzureADOboTokenProvider`

@@ -136,8 +136,8 @@ public sealed class GreetingService(ILogger<GreetingService> logger, IOptions<Ap
   `IGreetingService`. `[Scoped]` gives it a scoped lifetime; use `[Shared]` for a singleton, or no
   lifetime attribute for a transient.
 - `IOptions<ApplicationConfig>` gives the values of the `Application.Configuration` section.
-- `logger.Business()` marks the entry with the `Business` category. `Technical()` and
-  `Monitoring()` are the other categories.
+- `logger.Business()` marks the entry with the `Business` category. `Technical()` is the
+  other category, and `Category(...)` writes in any other one.
 
 ## Step 5: Write Program.cs
 

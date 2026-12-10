@@ -40,7 +40,9 @@ public class CategorySerilogTesters
         sink.Emited.Should().BeTrue();
         sink.Emited = false;
 
+#pragma warning disable CS0618 // Monitoring() is obsolete: keep testing it until it is removed.
         logger.Monitoring().Add("Code", "100").AddMemoryUsage().LogDebug("Monitoring");
+#pragma warning restore CS0618
         sink.Emited.Should().BeTrue();
     }
 
@@ -65,7 +67,7 @@ public class CategorySerilogTesters
         var logger = serviceProvider.GetService<ILogger<SystemResources>>()!;
 #pragma warning restore CS0618
 
-        logger.Monitoring().Add("Code", 100).LogInformation("Message monitoring");
+        logger.Category(MessageCategory.Monitoring).Add("Code", 100).LogInformation("Message monitoring");
 
         Assert.True(sink.Emited);
         sink.Emited = false;
