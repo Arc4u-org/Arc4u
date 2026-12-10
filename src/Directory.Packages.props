@@ -36,8 +36,8 @@
     <!-- Security pin (GHSA-jhxf-6qff-p2jg): Microsoft.IdentityModel.Tokens only asks for 10.0.2. Referenced in Arc4u.OAuth2. -->
     <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
     <PackageVersion Include="Azure.Identity" Version="1.21.0" />
-    <PackageVersion Include="Microsoft.Data.SqlClient" Version="7.1.2" />
-    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="9.0.23" />
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
     <PackageVersion Include="Dapr.Client" Version="1.19.1" />
     <PackageVersion Include="MongoDB.Driver" Version="3.14.1" />
     <PackageVersion Include="Microsoft.AspNetCore.OData" Version="9.5.0" />
