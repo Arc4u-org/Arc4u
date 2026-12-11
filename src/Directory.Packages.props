@@ -34,7 +34,7 @@
     <PackageVersion Include="Moq" Version="4.21.0" />
     <PackageVersion Include="System.IdentityModel.Tokens.Jwt" Version="8.25.0" />
     <!-- Security pin (GHSA-jhxf-6qff-p2jg): Microsoft.IdentityModel.Tokens only asks for 10.0.2. Referenced in Arc4u.OAuth2. -->
-    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
     <PackageVersion Include="Azure.Identity" Version="1.21.0" />
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="7.1.2" />
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="9.0.23" />
