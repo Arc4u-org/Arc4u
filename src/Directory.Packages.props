@@ -17,7 +17,7 @@
     <PackageVersion Include="Grpc.StatusProto" Version="2.85.0" />
     <!-- Build only: the protoc it bundles (35.1) sets the floor of the Google.Protobuf runtime below. -->
     <PackageVersion Include="Grpc.Tools" Version="2.86.0" />
-    <PackageVersion Include="Google.Protobuf" Version="3.36.2" />
+    <PackageVersion Include="Google.Protobuf" Version="3.37.0" />
     <PackageVersion Include="Microsoft.IdentityModel.Protocols.OpenIdConnect" Version="8.25.0" />
     <PackageVersion Include="Microsoft.IO.RecyclableMemoryStream" Version="4.0.1" />
     <PackageVersion Include="Serilog.Enrichers.Environment" Version="3.0.1" />
@@ -40,10 +40,10 @@
     <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="9.0.23" />
     <PackageVersion Include="Dapr.Client" Version="1.19.1" />
     <PackageVersion Include="MongoDB.Driver" Version="3.14.1" />
-    <PackageVersion Include="Microsoft.AspNetCore.OData" Version="9.5.0" />
+    <PackageVersion Include="Microsoft.AspNetCore.OData" Version="9.7.0" />
     <PackageVersion Include="Castle.Core" Version="5.2.1" />
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="Serilog.Sinks.XUnit" Version="3.0.19" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="xunit" Version="2.9.3" />
