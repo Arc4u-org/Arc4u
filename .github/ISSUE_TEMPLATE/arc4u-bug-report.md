@@ -7,9 +7,6 @@ assignees: ''
 
 ---
 
-**Information**
-If the bug is linked to the Arc4u Guidance, please go to the [Arc4u.Guidance.Doc repo](https://github.com/GFlisch/Arc4u.Guidance.Doc/issues).
-
 **Describe the bug**
 A clear and concise description of what the bug is.
 
