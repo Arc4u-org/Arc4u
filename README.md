@@ -94,12 +94,6 @@ which packages ship and which do not.
 - [Release notes](https://docs.arc4u.net/releases/)
 - The site sources are in [`docs/`](docs/).
 
-## Arc4u.Guidance
-
-[Arc4u.Guidance](https://marketplace.visualstudio.com/items?itemName=Arc4u.Guidance2022-2) is a commercial Visual Studio
-extension that generates a .NET solution of micro-services preconfigured with Arc4u. Arc4u
-does not require it. See its [documentation repository](https://github.com/GFlisch/Arc4u.Guidance.Doc).
-
 ## Contributing
 
 Bug reports, fixes and documentation improvements are welcome. Read
